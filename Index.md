@@ -4,4 +4,5 @@ All solved problems organized by pattern/category.
 
 
 ## Uncategorized
+- [Find Center of Star Graph](./LeetCode/find-center-of-star-graph) - *Easy*
 - [Minimum Lights to Illuminate a Road](./LeetCode/minimum-lights-to-illuminate-a-road) - *Medium*
